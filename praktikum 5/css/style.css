@@ -1,0 +1,22 @@
+img {
+    width : 50px;
+}
+
+header {
+    margin : -16 -8px;
+    background-color: aqua;
+}
+header ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    padding : 4px 20px;
+}
+
+header ul li {
+    margin-right: auto;
+}
+
+header ul li:last-child {
+    margin-right: 0;
+}

@@ -1,0 +1,35 @@
+* {box-sizing: border-box;}
+body {margin: 0;}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    min-height: 300px;
+    margin: 30px auto;
+}
+header, footer {
+    background: khaki;
+    padding: 10px;
+    height: 40px;
+}
+.main {
+    display: flex;
+    flex: 1;
+    min-height: 200px;
+}
+article {
+    flex: 1;
+    background: lightblue;
+    padding: 10px;
+}
+aside {
+    width: 100px;
+    background: lightgreen;
+    padding: 10px;
+}
+nav {
+    width: 100px;
+    background: lightcoral;
+    padding: 10px;
+}

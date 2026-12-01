@@ -1,0 +1,53 @@
+.wrapper {
+    width: 700px;
+    margin: 30px auto;
+    overflow: hidden;
+}
+
+.logo {
+   float: left;
+   width: 100px;
+   height: 50px;
+   margin-bottom: 10px;
+   background: #f5e920;        
+}
+
+.menu {
+    float: right;
+    width: 590px;
+    height: 50px;
+    margin-bottom: 10px;
+    background: red;
+}
+
+.kiri {
+    float: left;
+    width: 100px;
+    height: 300px;
+    background: green;
+    margin: 0 10px 10px 0;
+}
+
+.tengah {
+    float: left;
+    width: 490px;
+    height: 300px;
+    margin-bottom: 10px;
+    background: blue;
+    margin: 0 1% 10px 0%;
+}
+
+.kanan {
+    float: right;
+    width: 100px;
+    height: 300px;
+    background: aqua;
+    margin-bottom: 10px;
+}
+
+.footer {
+    clear: both;
+    width: 700px;
+    height: 50px;
+    background: navy;
+}
